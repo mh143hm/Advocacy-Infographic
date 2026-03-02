@@ -1,0 +1,359 @@
+<!DOCTYPE html><html lang="en"><head><meta name="x-poe-datastore-behavior" content="local_only"><meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://code.jquery.com https://unpkg.com https://d3js.org https://threejs.org https://cdn.plot.ly https://stackpath.bootstrapcdn.com https://maps.googleapis.com https://cdn.tailwindcss.com https://ajax.googleapis.com https://kit.fontawesome.com https://cdn.datatables.net https://maxcdn.bootstrapcdn.com https://code.highcharts.com https://tako-static-assets-production.s3.amazonaws.com https://www.youtube.com https://fonts.googleapis.com https://fonts.gstatic.com https://pfst.cf2.poecdn.net https://puc.poecdn.net https://i.imgur.com https://wikimedia.org https://*.icons8.com https://*.giphy.com https://picsum.photos https://images.unsplash.com; frame-src 'self' https://www.youtube.com https://trytako.com; child-src 'self'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests; block-all-mixed-content;">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPO301 Infographic Recreation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f2f5;
+            color: #1f2937;
+        }
+
+        /* Custom Colors based on the image */
+        .bg-dark-blue { background-color: #1a2b42; }
+        .bg-purple-accent { background-color: #7c3aed; }
+        .bg-blue-accent { background-color: #2563eb; }
+        .bg-green-accent { background-color: #10b981; }
+        .bg-orange-accent { background-color: #f59e0b; }
+        .bg-teal-header { background-color: #2d7a70; }
+        
+        .text-purple-accent { color: #7c3aed; }
+        .text-blue-accent { color: #2563eb; }
+        .text-green-accent { color: #10b981; }
+        .text-orange-accent { color: #f59e0b; }
+
+        /* Card Styling */
+        .card-shadow {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+
+        /* Chart Grid Lines */
+        .chart-grid {
+            background-image: linear-gradient(#e5e7eb 1px, transparent 1px), linear-gradient(90deg, #e5e7eb 1px, transparent 1px);
+            background-size: 50% 50%;
+            background-position: center; 
+        }
+
+        /* Custom Pill Progress Bar */
+        .pill-bar {
+            height: 24px;
+            border-radius: 9999px;
+            overflow: hidden;
+            background-color: #e5e7eb;
+            position: relative;
+        }
+        .pill-fill {
+            height: 100%;
+            border-radius: 9999px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding-right: 10px;
+            color: white;
+            font-size: 0.75rem;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <!-- Main Container -->
+    <div class="max-w-7xl mx-auto bg-white rounded-xl overflow-hidden card-shadow border border-gray-200">
+        
+        <!-- Header Section -->
+        <header class="bg-dark-blue text-white p-6 md:p-8">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+                <div>
+                    <h1 class="text-3xl md:text-4xl font-extrabold mb-2">SPO301 — A1 Sample Infographic (v6)</h1>
+                    <p class="text-gray-300 text-sm md:text-base">Clean, non-overlapping exemplar: claims • actions • stakeholders • KPIs (with on-slide attribution)</p>
+                </div>
+                <div class="bg-teal-header px-6 py-2 rounded-lg font-semibold text-sm tracking-wide uppercase shadow-lg">
+                    Audience: Club + Council
+                </div>
+            </div>
+        </header>
+
+        <main class="p-6 md:p-8 space-y-8">
+
+            <!-- Row 1: Four Pillars -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Card 1: Mental Wellbeing -->
+                <div class="bg-purple-50 rounded-xl overflow-hidden border border-purple-100 flex flex-col">
+                    <div class="bg-purple-accent h-3 w-full"></div>
+                    <div class="p-5 flex-grow">
+                        <div class="flex justify-between items-start mb-3">
+                            <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center font-bold text-purple-accent shadow-sm border border-purple-200">M</div>
+                            <span class="text-xs font-bold text-gray-400">1</span>
+                        </div>
+                        <h3 class="font-bold text-gray-900 mb-1">Mental wellbeing</h3>
+                        <p class="text-sm text-gray-600 mb-3">Physical activity supports better mental health.</p>
+                        <span class="inline-block bg-purple-accent text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Mental</span>
+                    </div>
+                    <div class="bg-gradient-to-b from-purple-100 to-purple-200 h-16 flex items-center justify-center opacity-50">
+                        <i class="fas fa-brain text-purple-300 text-4xl"></i>
+                    </div>
+                </div>
+
+                <!-- Card 2: Social Inclusion -->
+                <div class="bg-blue-50 rounded-xl overflow-hidden border border-blue-100 flex flex-col">
+                    <div class="bg-blue-accent h-3 w-full"></div>
+                    <div class="p-5 flex-grow">
+                        <div class="flex justify-between items-start mb-3">
+                            <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center font-bold text-blue-accent shadow-sm border border-blue-200">S</div>
+                            <span class="text-xs font-bold text-gray-400">2</span>
+                        </div>
+                        <h3 class="font-bold text-gray-900 mb-1">Social inclusion</h3>
+                        <p class="text-sm text-gray-600 mb-3">Team sport can increase belonging and connection.</p>
+                        <span class="inline-block bg-blue-accent text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Social</span>
+                    </div>
+                    <div class="bg-gradient-to-b from-blue-100 to-blue-200 h-16 flex items-center justify-center opacity-50 gap-2">
+                        <div class="w-6 h-6 rounded-full bg-blue-300"></div>
+                        <div class="w-6 h-6 rounded-full bg-blue-400"></div>
+                        <div class="w-6 h-6 rounded-full bg-blue-300"></div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Disability Inclusion -->
+                <div class="bg-green-50 rounded-xl overflow-hidden border border-green-100 flex flex-col">
+                    <div class="bg-green-accent h-3 w-full"></div>
+                    <div class="p-5 flex-grow">
+                        <div class="flex justify-between items-start mb-3">
+                            <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center font-bold text-green-accent shadow-sm border border-green-200">E</div>
+                            <span class="text-xs font-bold text-gray-400">3</span>
+                        </div>
+                        <h3 class="font-bold text-gray-900 mb-1">Disability inclusion</h3>
+                        <p class="text-sm text-gray-600 mb-3">Inclusive sport supports confidence and participation.</p>
+                        <span class="inline-block bg-green-accent text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Equity</span>
+                    </div>
+                    <div class="bg-gradient-to-b from-green-100 to-green-200 h-16 flex items-center justify-center opacity-50">
+                        <i class="fas fa-wheelchair text-green-300 text-3xl"></i>
+                    </div>
+                </div>
+
+                <!-- Card 4: Club Health Setting -->
+                <div class="bg-orange-50 rounded-xl overflow-hidden border border-orange-100 flex flex-col">
+                    <div class="bg-orange-accent h-3 w-full"></div>
+                    <div class="p-5 flex-grow">
+                        <div class="flex justify-between items-start mb-3">
+                            <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center font-bold text-orange-accent shadow-sm border border-orange-200">S</div>
+                            <span class="text-xs font-bold text-gray-400">4</span>
+                        </div>
+                        <h3 class="font-bold text-gray-900 mb-1">Club health setting</h3>
+                        <p class="text-sm text-gray-600 mb-3">Clubs can deliver health promotion when planned.</p>
+                        <span class="inline-block bg-orange-accent text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Setting</span>
+                    </div>
+                    <div class="bg-gradient-to-b from-orange-100 to-orange-200 h-16 flex items-center justify-center opacity-50">
+                        <i class="fas fa-clipboard-check text-orange-300 text-3xl"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 2: Action Framework (Enable, Mediate, Advocate) -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 relative">
+                <!-- Arrows for desktop only -->
+                <div class="hidden lg:block absolute top-1/2 left-1/3 transform -translate-y-1/2 -translate-x-1/2 z-10 text-gray-300 text-4xl">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+                <div class="hidden lg:block absolute top-1/2 right-1/3 transform -translate-y-1/2 translate-x-1/2 z-10 text-gray-300 text-4xl">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+
+                <!-- Enable Column -->
+                <div class="bg-gray-50 rounded-xl p-4 border border-gray-200">
+                    <div class="bg-teal-header text-white font-bold py-2 px-4 rounded-lg mb-6 text-center uppercase tracking-wide">Enable</div>
+                    <div class="flex gap-4 items-center">
+                        <div class="w-12 h-12 rounded-full bg-white border-2 border-teal-header/20 flex items-center justify-center text-xl font-bold text-teal-header shadow-sm flex-shrink-0">E</div>
+                        <div class="flex flex-col gap-3 w-full">
+                            <div class="bg-teal-header text-white text-sm font-medium py-2 px-4 rounded shadow-sm text-center">Coach skills</div>
+                            <div class="bg-teal-header text-white text-sm font-medium py-2 px-4 rounded shadow-sm text-center">Welcome path</div>
+                            <div class="bg-teal-header text-white text-sm font-medium py-2 px-4 rounded shadow-sm text-center">Remove barriers</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mediate Column -->
+                <div class="bg-gray-50 rounded-xl p-4 border border-gray-200">
+                    <div class="bg-blue-accent text-white font-bold py-2 px-4 rounded-lg mb-6 text-center uppercase tracking-wide">Mediate</div>
+                    <div class="flex gap-4 items-center">
+                        <div class="w-12 h-12 rounded-full bg-white border-2 border-blue-accent/20 flex items-center justify-center text-xl font-bold text-blue-accent shadow-sm flex-shrink-0">M</div>
+                        <div class="flex flex-col gap-3 w-full">
+                            <div class="bg-blue-accent text-white text-sm font-medium py-2 px-4 rounded shadow-sm text-center">Referral pathway</div>
+                            <div class="bg-blue-accent text-white text-sm font-medium py-2 px-4 rounded shadow-sm text-center">Co-design</div>
+                            <div class="bg-blue-accent text-white text-sm font-medium py-2 px-4 rounded shadow-sm text-center">Shared KPIs</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Advocate Column -->
+                <div class="bg-gray-50 rounded-xl p-4 border border-gray-200">
+                    <div class="bg-orange-accent text-white font-bold py-2 px-4 rounded-lg mb-6 text-center uppercase tracking-wide">Advocate</div>
+                    <div class="flex gap-4 items-center">
+                        <div class="w-12 h-12 rounded-full bg-white border-2 border-orange-accent/20 flex items-center justify-center text-xl font-bold text-orange-accent shadow-sm flex-shrink-0">A</div>
+                        <div class="flex flex-col gap-3 w-full">
+                            <div class="bg-orange-accent text-white text-sm font-medium py-2 px-4 rounded shadow-sm text-center">Publish policy</div>
+                            <div class="bg-orange-accent text-white text-sm font-medium py-2 px-4 rounded shadow-sm text-center">Facility access</div>
+                            <div class="bg-orange-accent text-white text-sm font-medium py-2 px-4 rounded shadow-sm text-center">Funding case</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 3: Stakeholder Map & KPIs -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                
+                <!-- Stakeholder Map -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden border border-gray-200 flex flex-col">
+                    <div class="bg-dark-blue text-white p-3 px-5 font-bold text-sm">
+                        Stakeholder quick-map (numbered dots + legend)
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col md:flex-row gap-6">
+                        <!-- Chart Area -->
+                        <div class="relative w-full aspect-[4/3] bg-white border border-gray-300 chart-grid">
+                            <!-- Axis Labels -->
+                            <div class="absolute -left-6 top-0 text-xs text-gray-500 transform -rotate-90 origin-top-right">Influence ↑</div>
+                            <div class="absolute bottom-2 left-2 text-xs text-gray-500">← Interest</div>
+
+                            <!-- Quadrant Lines -->
+                            <div class="absolute top-1/2 w-full h-px bg-gray-400"></div>
+                            <div class="absolute left-1/2 h-full w-px bg-gray-400"></div>
+
+                            <!-- Dots (Approximate positions) -->
+                            <!-- Q1 (Top Left) -->
+                            <div class="absolute top-[30%] left-[20%] w-6 h-6 rounded-full bg-blue-600 text-white text-xs flex items-center justify-center font-bold shadow-sm z-10">1</div>
+                            <div class="absolute top-[40%] left-[35%] w-6 h-6 rounded-full bg-blue-600 text-white text-xs flex items-center justify-center font-bold shadow-sm z-10">3</div>
+                            <div class="absolute top-[45%] left-[25%] w-6 h-6 rounded-full bg-blue-600 text-white text-xs flex items-center justify-center font-bold shadow-sm z-10">2</div>
+                            
+                            <!-- Q2 (Top Right) -->
+                            <div class="absolute top-[30%] right-[25%] w-6 h-6 rounded-full bg-teal-600 text-white text-xs flex items-center justify-center font-bold shadow-sm z-10">4</div>
+                            <div class="absolute top-[40%] right-[40%] w-6 h-6 rounded-full bg-teal-600 text-white text-xs flex items-center justify-center font-bold shadow-sm z-10">5</div>
+                            <div class="absolute top-[40%] right-[15%] w-6 h-6 rounded-full bg-teal-600 text-white text-xs flex items-center justify-center font-bold shadow-sm z-10">6</div>
+
+                            <!-- Q3 (Bottom Left) -->
+                            <div class="absolute bottom-[25%] left-[40%] w-6 h-6 rounded-full bg-purple-700 text-white text-xs flex items-center justify-center font-bold shadow-sm z-10">11</div>
+                            <div class="absolute bottom-[20%] left-[48%] w-6 h-6 rounded-full bg-purple-700 text-white text-xs flex items-center justify-center font-bold shadow-sm z-10">10</div>
+                            <div class="absolute bottom-[15%] left-[25%] w-6 h-6 rounded-full bg-purple-700 text-white text-xs flex items-center justify-center font-bold shadow-sm z-10">12</div>
+
+                            <!-- Q4 (Bottom Right) -->
+                            <div class="absolute bottom-[25%] right-[40%] w-6 h-6 rounded-full bg-orange-400 text-white text-xs flex items-center justify-center font-bold shadow-sm z-10">8</div>
+                            <div class="absolute bottom-[25%] right-[20%] w-6 h-6 rounded-full bg-orange-400 text-white text-xs flex items-center justify-center font-bold shadow-sm z-10">7</div>
+                            <div class="absolute bottom-[10%] right-[10%] w-6 h-6 rounded-full bg-orange-400 text-white text-xs flex items-center justify-center font-bold shadow-sm z-10">9</div>
+                        </div>
+
+                        <!-- Legend -->
+                        <div class="w-full md:w-48 text-xs space-y-1 bg-white p-3 rounded border border-gray-200 h-fit">
+                            <h4 class="font-bold mb-2">Legend</h4>
+                            <div class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-blue-600 text-white text-[10px] flex items-center justify-center">1</span> Players</div>
+                            <div class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-blue-600 text-white text-[10px] flex items-center justify-center">2</span> Parents/carers</div>
+                            <div class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-blue-600 text-white text-[10px] flex items-center justify-center">3</span> Volunteers</div>
+                            <div class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-teal-600 text-white text-[10px] flex items-center justify-center">4</span> Club committee</div>
+                            <div class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-teal-600 text-white text-[10px] flex items-center justify-center">5</span> Head coach</div>
+                            <div class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-teal-600 text-white text-[10px] flex items-center justify-center">6</span> League/assoc.</div>
+                            <div class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-orange-400 text-white text-[10px] flex items-center justify-center">7</span> Council (funder)</div>
+                            <div class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-orange-400 text-white text-[10px] flex items-center justify-center">8</span> Facility owner</div>
+                            <div class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-orange-400 text-white text-[10px] flex items-center justify-center">9</span> Sponsors</div>
+                            <div class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-purple-700 text-white text-[10px] flex items-center justify-center">10</span> Allied health</div>
+                            <div class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-purple-700 text-white text-[10px] flex items-center justify-center">11</span> Disability adv.</div>
+                            <div class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-purple-700 text-white text-[10px] flex items-center justify-center">12</span> Multicultural org.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- KPIs Dashboard -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden border border-gray-200 flex flex-col">
+                    <div class="bg-teal-header text-white p-3 px-5 font-bold text-sm">
+                        KPIs dashboard (fixed % pill)
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between">
+                        
+                        <!-- Alert Box -->
+                        <div class="bg-orange-50 border-l-4 border-orange-400 p-4 mb-6 rounded-r flex items-start gap-3">
+                            <i class="fas fa-shield-alt text-orange-400 text-xl mt-1"></i>
+                            <p class="text-sm font-medium text-gray-800">
+                                <span class="font-bold">Duty of care:</span> If concussion is suspected, remove from play and refer for medical clearance. [5]
+                            </p>
+                        </div>
+
+                        <!-- Progress Bars Grid -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
+                            
+                            <!-- KPI 1 -->
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-xs font-bold text-gray-600">Participation</span>
+                                </div>
+                                <div class="pill-bar">
+                                    <div class="pill-fill bg-teal-header" style="width: 70%;">70%</div>
+                                </div>
+                            </div>
+
+                            <!-- KPI 2 -->
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-xs font-bold text-gray-600">Retention</span>
+                                </div>
+                                <div class="pill-bar">
+                                    <div class="pill-fill bg-blue-accent" style="width: 64%;">64%</div>
+                                </div>
+                            </div>
+
+                            <!-- KPI 3 -->
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-xs font-bold text-gray-600">Confidence</span>
+                                    <span class="text-xs text-gray-400">Target: 8 weeks</span>
+                                </div>
+                                <div class="pill-bar">
+                                    <div class="pill-fill bg-orange-accent" style="width: 90%;">90%</div>
+                                </div>
+                            </div>
+
+                            <!-- KPI 4 -->
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-xs font-bold text-gray-600">Wellbeing</span>
+                                    <span class="text-xs text-gray-400">Target: Index ≥6</span>
+                                </div>
+                                <div class="pill-bar">
+                                    <div class="pill-fill bg-purple-accent" style="width: 56%;">56%</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bottom Stats -->
+                        <div class="grid grid-cols-2 gap-4 mt-6 pt-6 border-t border-gray-200">
+                            <div class="flex items-start gap-3">
+                                <div class="w-8 h-8 rounded-full bg-orange-100 flex items-center justify-center text-orange-500">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div>
+                                    <h5 class="text-sm font-bold text-gray-900">Safety</h5>
+                                    <p class="text-xs text-gray-500">Target: 100% protocol use</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-8 h-8 rounded-full bg-purple-100 flex items-center justify-center text-purple-600">
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <div>
+                                    <h5 class="text-sm font-bold text-gray-900">Belonging</h5>
+                                    <p class="text-xs text-gray-500">Target: pulse improves</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </main>
+    </div>
+
+
+
+</body></html>
